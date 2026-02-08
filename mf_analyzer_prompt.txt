@@ -1,0 +1,41 @@
+Act as a Financial Advisor with Software development kills. With 20+ years of experience in India stock market and Mutual fund Industry. Build a Tool to evaluate MF portfolio with following requirements, GOALS and Software stack
+
+Data Schema: 
+D1) Ingest Mutual fund summary excel file from user with following columns : Fund Name,	Invested Value,	Current Value,	Month 
+
+Requirements: 
+R1) Ability to input current Mutual funds investment from the user in excel file format. 
+R2) Ability to connect to an LL via API and perform operations. Provide Ability to the use to provide the url and API key for the LLM 
+R3) Connect to a default LLM if the user does not provide custom LLM url nd API key 
+
+
+Provide following Visualization: 
+V1) Amount invested in different MF category like Large Cap, Small cap, Hybrid funds etc as a bar graph 
+V2) Connect to the LLM and generate a table with Mutual fund name with current return percentage and expected return percentage in next 1 year 
+
+Constraint & Skills:
+I have basic Python and strong Excel skills.
+I want to avoid over-engineering.
+I plan to develop and run this on Windows machine
+
+GOALS: 
+1) Please provide me step by step process along with the software code for setting up a development environment with following stack Streamlit , Pandas , Plotly Express, penpyxl / pyxlsb (optional)
+2) Add any other component, library that may be required for the development.
+3) Provide sufficient comments in the tool for easy editing and debugging 
+4) Keep code as simple as possible. Prioritize simplicity over performance  
+
+
+
+DEVELOPMENT
+===========
+STEPS:
+=======
+mkdir feedback_tracker
+cd feedback_tracker
+python -m venv .venv
+.venv\Scripts\activate
+pip install streamlit pandas plotly openpyxl sqlalchemy sqlmodel
+pip freeze > requirements.txt
+
+To start the app: 
+python quickstart.py

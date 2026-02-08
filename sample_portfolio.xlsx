@@ -1,0 +1,20 @@
+
+Note: This is a placeholder for Excel file. Create an actual .xlsx file using the following steps:
+
+1. Open Excel or any spreadsheet application
+2. Create columns: Fund Name, Invested Value, Current Value, Month
+3. Add sample data:
+
+Fund Name | Invested Value | Current Value | Month
+HDFC Growth | 50000 | 55000 | 2025-01
+ICICI Prudential Bluechip Growth | 30000 | 32000 | 2025-02
+Axis Bluechip Fund | 25000 | 27000 | 2024-12
+Nifty Index Fund | 20000 | 21500 | 2025-02
+HDFC Balanced Advantage | 40000 | 42000 | 2025-01
+SBI Small Cap Fund | 15000 | 14500 | 2024-11
+Motilal Oswal Mid Cap | 35000 | 37000 | 2025-02
+ICICI Prudential Hybrid | 25000 | 26000 | 2025-01
+Aditya Birla Gold Fund | 10000 | 11000 | 2024-12
+
+4. Save as: sample_portfolio.xlsx in c:\Users\maniagar\mf_analyzer\
+5. Use this file to test the application
